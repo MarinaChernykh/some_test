@@ -1,0 +1,5 @@
+.venv_1
+venv-1/
+.data/input.csv
+llm.ipynb
+my.ipynb
